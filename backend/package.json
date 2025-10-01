@@ -1,0 +1,24 @@
+{
+  "name": "travel_app",
+  "version": "1.0.0",
+  "description": "Travel App",
+  "license": "ISC",
+  "author": "Amit Kumar",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.2",
+    "nodemon": "^3.1.10",
+    "uuid": "^13.0.0"
+  }
+}
